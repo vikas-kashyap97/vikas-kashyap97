@@ -8,27 +8,27 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F77B25&center=true&width=435&lines=Front-End+Developer;Gen+AI+Developer;a+Coder;UI+Designer;a+Creative+Thinker;a+Problem+Solver;an+Enthusiast+Learner;a+Web+Developer;a+Tech+Lover" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F77B25&center=true&width=435&lines=Full-Stack+Developer;MERN+Stack+Developer;a+Coder;UI+Designer;a+Creative+Thinker;a+Problem+Solver;an+Enthusiast+Learner;a+Web+Developer;a+Tech+Lover" alt="Typing SVG" />
 </div>
 
 
 ## 🚀 About Me
 
-I'm Vikas Kashyap, a passionate Front-End & AI Developer from India, specializing in creating sleek, responsive, and intelligent web applications. With deep expertise in React.js, JavaScript, and AI Integration, I bridge the gap between user-centric design and cutting-edge AI solutions. I focus on AI-driven innovation — from LangChain and RAG pipelines to crafting LLM-powered apps that solve real-world problems.
+I'm Vikas Kashyap, a passionate Full-Stack Developer from India, building fast, responsive, and scalable web applications on the MERN stack. I work across the whole stack — from clean, mobile-first React.js interfaces styled with Tailwind CSS to secure Node.js/Express.js REST APIs, JWT authentication, and MongoDB data models.
 
 ### 💡 Quick Highlights
 
-- 🔭 Currently working on [**LangChain models**](https://github.com/vikas-kashyap97/langchain_models.git)
-- 🌱 Learning **LangChain models are AI-powered components**
-- 👯 Looking to collaborate on **LLM projects**
-- 💬 Ask me about **JavaScript, React, AI, LangChain, LLM and Frontend Development**
+- 🔭 Currently building full-stack web applications with **React.js, Next.js, Node.js, Express.js and MongoDB**
+- 🌱 Sharpening my skills in **Next.js, performance optimization and scalable backend architecture**
+- 👯 Looking to collaborate on **full-stack and open-source web projects**
+- 💬 Ask me about **JavaScript, React, Next.js, Node.js, Express, MongoDB and REST APIs**
 - 📫 **vikaskashyaprock@gmail.com**
 - 🎲 Fun fact: I turn coffee into clean, maintainable code! ☕💻
 
 ## 🛠️ Tech Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,sass,git,github,nodejs,azure,fastapi,firebase" alt="Tech Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,vite,tailwind,sass,nodejs,express,mongodb,mysql,supabase,firebase,git,github" alt="Tech Skills" />
 </div>
 
 ## 🌐 Let's Connect!
@@ -42,19 +42,17 @@ I'm Vikas Kashyap, a passionate Front-End & AI Developer from India, specializin
   </a>
 </div>
 
-## 🤖 Project Spotlight: LangChain models
+## 🏥 Project Spotlight: ZeeCare Medical Institute
 
-🚀 LangChain models are AI-powered components and apps — my latest project, where I’m mastering LangChain best practices and building real-world AI apps powered by LLMs.
+🚀 A full-stack hospital management system built with React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, JWT and Cloudinary.
 
 ### Key Features
 
-- 🔭 Currently working on advanced LangChain models and LLM-based solutions
-- 🌱 Learning and building with Retrieval-Augmented Generation (RAG) and AI prompt engineering
-- 👯 Looking to collaborate on impactful LLM and AI integration projects
-- 💬 Ask me about JavaScript, React, AI Integration, LangChain, Prompt Engineering, RAG, and Frontend Development
+- 🩺 Public patient website with hospital information and appointment booking by department, doctor and date
+- 🛠️ Separate admin dashboard to manage appointments, add doctors with profile photos, create admin accounts and reply to patient messages
+- 🔐 Secure JWT-based authentication with bcrypt password hashing
+- 🖼️ Cloudinary image uploads for doctor profiles
 - 📫 Reach out at vikaskashyaprock@gmail.com
-- 🎲 Fun fact: I turn coffee into clean, maintainable code and AI-driven solutions! ☕🤖💻
-
 
 ---
 
