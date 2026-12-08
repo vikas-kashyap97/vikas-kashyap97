@@ -34,6 +34,9 @@ I'm Vikas Kashyap, a passionate Full-Stack Developer from India, building fast, 
 ## 🌐 Let's Connect!
 
 <div align="center">
+  <a href="https://portfolio-vikas-kashyap.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/vikas-kashyap97" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
